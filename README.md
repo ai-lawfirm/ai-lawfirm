@@ -1,6 +1,6 @@
 # AI-LawFirm
 
-**A Grok-centered operating system for legal practice — designed to grow into a large-scale AI legal platform that researches, analyzes, and supports litigation across Korean and international law.**
+**The goal is to set up legal-practice infrastructure with AI agents and AI development tools — Cursor, Grok Build, and Grok Bot — so one solo lawyer can work with the output of a ten-person firm. That infrastructure is built around Grok today, and is designed to grow into a large-scale AI legal platform for research, case analysis, and litigation support across Korean and international law.**
 
 This public page introduces the project. The working source remains in private repositories. Nothing here is legal advice; a licensed lawyer reviews and approves substantive conclusions and any external action.
 
@@ -9,6 +9,8 @@ This public page introduces the project. The working source remains in private r
 ## Vision
 
 > This section describes the **long-term plan**. It is not what the repositories implement today.
+
+A core goal is to give one practicing lawyer the working capacity of a ten-person firm. That is a **goal**, not a result already measured. The path is to set up legal-practice infrastructure with AI agents and AI development tools such as Cursor, Grok Build, and Grok Bot. The operating package already in the private repos — versioned practice skills, source-verification rules, and a Grok-first workflow — is the first layer of that goal. The larger platform below is how that capacity is meant to scale.
 
 AI-LawFirm’s aim is to become a large-scale AI legal platform and, over time, a domain-specialized legal model. The platform would integrate Korean (domestic) and international legal data in one research and work environment:
 
@@ -225,7 +227,7 @@ Questions about the project can be directed to Jay via GitHub or X.
 
 # AI-LawFirm (한국어)
 
-**변호사의 실무 창구를 Grok으로 운영하는 법률 AI 운영 체계. 장기적으로는 한국과 해외의 법령·판례·재판 정보를 아우르는 대규모 AI 법률 플랫폼으로 키우는 것이 목표입니다.**
+**목표는 Cursor, Grok Build, Grok Bot 같은 AI 에이전트·개발 도구로 법률 실무 인프라를 갖춰, 개인 변호사 1명이 10명이 일하는 효과를 내게 하는 것입니다. 지금은 Grok을 창구로 하는 운영 체계를 만들고 있으며, 장기적으로는 한국과 해외의 법령·판례·재판 정보를 아우르는 대규모 AI 법률 플랫폼으로 키우려 합니다.**
 
 이 페이지는 프로젝트를 소개하기 위한 공개 설명입니다. 실제 작업 원본은 비공개 저장소에 있습니다. 여기에 적힌 내용은 법률 자문이 아니며, 실질적인 결론과 대외 행위는 변호사가 검토하고 승인합니다.
 
@@ -234,6 +236,8 @@ Questions about the project can be directed to Jay via GitHub or X.
 ## 비전
 
 > 이 절은 **장기 계획**입니다. 지금 저장소에 구현되어 있는 상태가 아닙니다.
+
+핵심 목표 중 하나는, 개인 변호사 한 명이 열 명이 일하는 효과를 내게 하는 것입니다. 이미 측정된 성과가 아니라 **목표**입니다. Cursor, Grok Build, Grok Bot 같은 AI 에이전트·개발 도구로 법률 실무 인프라를 세팅하는 것이 그 방법입니다. 비공개 저장소에 있는 운영 패키지(버전 있는 실무 스킬, 원문 검증 규칙, Grok을 창구로 두는 업무 설계)가 그 목표의 첫 층이고, 아래의 더 큰 플랫폼 구상은 그 역량을 관할을 넘어 키우기 위한 다음 단계입니다.
 
 AI-LawFirm은 대규모 AI 법률 플랫폼, 더 나아가 법률 특화 모델로 성장하는 것을 목표로 합니다. 한국(국내)과 해외의 법률 데이터를 하나의 연구·실무 환경으로 모으려 합니다.
 
