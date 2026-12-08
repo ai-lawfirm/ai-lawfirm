@@ -44,7 +44,7 @@ A practicing lawyer also needs a stable operating environment — versioned rule
 
 ## The solution (what exists today)
 
-Today, AI-LawFirm is a **private legal-operations package** (`legal-ai-ops`) plus a small project pointer repository. It is the source of operating standards and deployable content for a lawyer-facing Grok workflow. It is **not** a case-file store, a remote-PC control server, or a system that certifies a legal review as complete.
+Today, AI-LawFirm is a legal-operations package. Its working code stays in a private repository, and this repository is the public showcase. The package is the source of operating standards and deployable content for a lawyer-facing Grok workflow. It is **not** a case-file store, a remote-PC control server, or a system that certifies a legal review as complete.
 
 The package separates two roles:
 
@@ -167,7 +167,7 @@ In the private repos today:
 - Operating standards, six practice skills, templates, synthetic evaluation fixtures, and release/rollback tooling
 - v0.2 integrated profile checked in as the intended setup
 - Repository validation and 22 unit tests reported passing (4 November 2026, Asia/Seoul), on a Linux container and on Windows; CI validation also reported passing
-- Organization `ai-lawfirm` owns two private repositories: `legal-ai-ops` (the ops source) and `ai-lawfirm` (a short project pointer)
+- This repository is the public showcase. The working code stays in a private repository.
 
 Explicitly **not** done, according to the same repos:
 
@@ -200,9 +200,9 @@ See [Vision](#vision): Korean law and precedent integration, court and trial dat
 
 Product screenshots and a short walkthrough will be added here. They will use synthetic or public examples only — no client or matter data.
 
-- [스크린샷 추가] — lawyer conversation in Grok (synthetic matter)
-- [스크린샷 추가] — research / report output with source-verification marks
-- [스크린샷 추가] — content version staging and selection
+- Coming soon. — lawyer conversation in Grok (synthetic matter)
+- Coming soon. — research / report output with source-verification marks
+- Coming soon. — content version staging and selection
 - [Demo link] — demo video or public walkthrough
 
 ---
@@ -212,12 +212,12 @@ Product screenshots and a short walkthrough will be added here. They will use sy
 **Jay Shin** designs and operates AI-LawFirm: the architecture, operating rules, evaluation discipline, and the path toward a cross-border legal data platform and Grok-based specialized model.
 
 - GitHub: [since2910](https://github.com/since2910)
-- X: [X handle]
+- X: [@jongmin_shin](https://x.com/jongmin_shin)
 
 ---
 
 ## Source code
 
-The working repositories under the `ai-lawfirm` organization are **private**. This public repository is a showcase description only. It does not include source code, prompts, client data, or credentials.
+This repository is the public showcase. The working code stays in a private repository. It does not include source code, prompts, client data, or credentials.
 
 Questions about the project can be directed to Jay via GitHub or X.
